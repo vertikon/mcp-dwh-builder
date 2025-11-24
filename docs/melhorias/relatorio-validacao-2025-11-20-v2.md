@@ -1,4 +1,4 @@
-# 📊 Relatorio de Validacao #2 - mcp-hulk
+# 📊 Relatorio de Validacao #2 - mcp-dwh-builder
 
 **Data:** 2025-11-20 11:30:57
 **Validador:** V9.4

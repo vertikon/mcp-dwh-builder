@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
+	"github.com/vertikon/mcp-dwh-builder/internal/domain/entities"
+	"github.com/vertikon/mcp-dwh-builder/internal/domain/repositories"
 )
 
 // TemplateMemoryRepository implements an in-memory template repository

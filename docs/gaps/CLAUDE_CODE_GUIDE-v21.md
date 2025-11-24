@@ -1,7 +1,7 @@
 # 🤖 Claude Code - Guia de Resolucao de GAPs V9.0
 
 **Relatorio #21**
-**Projeto:** mcp-hulk
+**Projeto:** mcp-dwh-builder
 **Data:** 2025-11-23 21:58:34
 **Validator:** V9.4
 **Score:** 95.0%
